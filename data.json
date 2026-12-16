@@ -1,0 +1,34 @@
+{
+  "group_1": [
+    {
+      "id": 1,
+      "name": "Олександр Коваленко",
+      "age": 19,
+      "role": "Студент",
+      "email": "kovalenko.o@student.vntu.edu.ua"
+    },
+    {
+      "id": 2,
+      "name": "Марія Шевченко",
+      "age": 18,
+      "role": "Студентка",
+      "email": "shevchenko.m@student.vntu.edu.ua"
+    }
+  ],
+  "group_2": [
+    {
+      "id": 3,
+      "name": "Іван Бойко",
+      "age": 20,
+      "role": "Студент",
+      "email": "boyko.i@student.vntu.edu.ua"
+    },
+    {
+      "id": 4,
+      "name": "Олена Мельник",
+      "age": 34,
+      "role": "Викладач",
+      "email": "melnyk.o@vntu.edu.ua"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Ім'я: Анна Ткачук | Email: tkachuk.a@gmail.com | Питання 1: Так | Питання 2: PHP та JS | Питання 3: 5
+Ім'я: Дмитро Кравченко | Email: kravchenko.d@ukr.net | Питання 1: Ні | Питання 2: Python | Питання 3: 4
+Ім'я: Софія Бондар | Email: bondar.s@student.vntu.edu.ua | Питання 1: Так | Питання 2: HTML/CSS/PHP | Питання 3: 5
