@@ -1,32 +1,26 @@
 <?php
-// Параметри авторизації згідно з умовою завдання
 $user = 'student';
 $pass = 'p@ssw0rd';
 
-// Формування GET-параметрів
 $queryParams = http_build_query([
     'user' => $user,
     'pass' => $pass
 ]);
 
-// Локальний файл data.json (оскільки зовнішній сервер lab.vntu.org недоступний)
 $url = 'data.json';
 
-// 1. Отримання JSON-даних через file_get_contents()
 $jsonData = file_get_contents($url);
 
 if ($jsonData === false) {
     die("Помилка отримання даних із джерела.");
 }
 
-// 2. Перетворення JSON у масив PHP за допомогою json_decode()
 $decodedData = json_decode($jsonData, true);
 
 if (json_last_error() !== JSON_ERROR_NONE) {
     die("Помилка розбору JSON: " . json_last_error_msg());
 }
 
-// 3. Об'єднання всіх записів про людей в один масив
 $allPeople = [];
 foreach ($decodedData as $group) {
     if (is_array($group)) {
