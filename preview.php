@@ -1,17 +1,14 @@
 <?php
-// Визначаємо URL до скрипту json.php на поточному сервері
 $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? "https://" : "http://";
 $host = $_SERVER['HTTP_HOST'] ?? 'localhost';
 $dir = rtrim(dirname($_SERVER['PHP_SELF']), '/\\');
 $apiUrl = $protocol . $host . $dir . '/json.php';
 
-// Отримуємо JSON через cURL (альтернатива file_get_contents для локальних HTTP-запитів)
 $ch = curl_init($apiUrl);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 $response = curl_exec($ch);
 curl_close($ch);
 
-// Якщо cURL не спрацював (наприклад, при запуску через CLI), читаємо напряму через запуск скрипту
 if ($response === false || empty($response)) {
     ob_start();
     include 'json.php';
